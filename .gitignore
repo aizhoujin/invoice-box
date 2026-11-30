@@ -1,5 +1,7 @@
 node_modules
 dist
+dist-offline
+release
 .DS_Store
 scripts/.private-key.pem
 scripts/generated-licenses-*.txt

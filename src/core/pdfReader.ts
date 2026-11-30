@@ -1,8 +1,15 @@
 import * as pdfjsLib from 'pdfjs-dist'
-import workerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
+import workerRaw from 'pdfjs-dist/build/pdf.worker.min.mjs?raw'
 import type { TextItem } from 'pdfjs-dist/types/src/display/api'
 
-pdfjsLib.GlobalWorkerOptions.workerSrc = workerUrl
+let workerInitialized = false
+
+function ensurePdfWorker(): void {
+  if (workerInitialized) return
+  const blob = new Blob([workerRaw], { type: 'text/javascript' })
+  pdfjsLib.GlobalWorkerOptions.workerSrc = URL.createObjectURL(blob)
+  workerInitialized = true
+}
 
 interface PositionedText {
   x: number
@@ -25,6 +32,7 @@ function isTextItem(item: unknown): item is TextItem {
  * 确保数电发票和传统增值税电子发票的字段顺序稳定可解析。
  */
 export async function extractPdfText(file: File): Promise<string> {
+  ensurePdfWorker()
   const buffer = await file.arrayBuffer()
   const loadingTask = pdfjsLib.getDocument({
     data: new Uint8Array(buffer),

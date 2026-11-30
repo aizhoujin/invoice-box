@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
+    "build:offline": "vite build --config vite.config.offline.ts",
     "preview": "vite preview",
     "test": "vitest run",
     "gen:keys": "node scripts/generate-keys.mjs",
@@ -24,6 +25,7 @@
     "tailwindcss": "^4.0.9",
     "typescript": "~5.7.3",
     "vite": "^6.2.0",
+    "vite-plugin-singlefile": "^2.3.4",
     "vitest": "^3.0.7",
     "vue-tsc": "^2.2.4"
   },
