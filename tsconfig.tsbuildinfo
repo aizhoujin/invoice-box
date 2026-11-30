@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/config/checkout.ts","./src/core/excelexporter.ts","./src/core/invoiceparser.ts","./src/core/license.ts","./src/core/pdfreader.ts","./src/core/publickey.ts","./src/core/sampleinvoices.ts","./src/core/zipexporter.ts","./src/types/invoice.ts","./src/app.vue","./src/components/pricingmodal.vue"],"version":"5.7.3"}
