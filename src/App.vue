@@ -249,7 +249,7 @@ function formatMoney(val: number): string {
             @click="pricingOpen = true"
           >
             <Crown class="h-3.5 w-3.5 text-amber-400" />
-            解锁永久版（¥6.9）
+            解锁永久版（¥1.9）
           </button>
         </div>
       </div>
