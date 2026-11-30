@@ -17,9 +17,9 @@ export const PRICING_PLANS: PricingPlan[] = [
   {
     id: 'personal',
     name: '个人永久买断版',
-    price: '¥39.9',
-    originalPrice: '¥69',
-    badge: '年底报销推荐',
+    price: '¥6.9',
+    originalPrice: '¥29.9',
+    badge: '早鸟试水价',
     description: '一次付费，永久本地使用，适合出差党、销售与自由职业者',
     features: [
       '解除单次 5 张限制，单次支持导入 500+ 张 PDF',
@@ -33,8 +33,8 @@ export const PRICING_PLANS: PricingPlan[] = [
   {
     id: 'pro',
     name: '财务 / 团队专业版',
-    price: '¥99',
-    originalPrice: '¥199',
+    price: '¥29.9',
+    originalPrice: '¥99',
     badge: '财务高频首选',
     description: '适合专职财务、行政与小微企业多设备长期使用',
     features: [
